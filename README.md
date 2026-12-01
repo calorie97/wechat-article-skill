@@ -6,6 +6,7 @@
 在你的 AI Agent 终端中运行：
 ```bash
 npx skills add calorie97/wechat-article-skill --skill wechat-article-crawler
+
 🛠️ 依赖安装
 使用该技能前，请确保安装必要的 Python 库：
 pip install curl_cffi beautifulsoup4
